@@ -178,7 +178,7 @@ section{position:relative}
 .hero p{max-width:470px;font-size:clamp(16px,1.5vw,18px);line-height:1.65;color:var(--creme);margin:22px 0 32px}
 .hero p b{color:var(--bege)}
 .hero .frame{position:relative;justify-self:end;width:min(100%,400px);aspect-ratio:9/16;max-height:76svh;border-radius:220px 220px 22px 22px;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.5);outline:1px solid rgba(199,203,207,.35);outline-offset:10px}
-.hero .frame video,.hero .frame img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.hero .frame video,.hero .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform-origin:50% 16%;will-change:transform}
 .leak{position:absolute;width:70vmax;height:70vmax;border-radius:50%;pointer-events:none;mix-blend-mode:screen;filter:blur(30px);z-index:1;
  background:radial-gradient(circle,rgba(226,196,122,.30) 0%,rgba(122,34,54,.25) 40%,rgba(46,10,19,0) 70%)}
 .scrollcue{position:absolute;left:50%;bottom:26px;z-index:3;width:1px;height:60px;background:rgba(250,245,236,.25);overflow:hidden}
@@ -354,7 +354,7 @@ form.f{display:grid;gap:16px;background:var(--bege);border-radius:22px;padding:c
 .dados{display:grid;gap:22px;margin-top:30px}
 .dados div{border-top:1px solid rgba(226,196,122,.35);padding-top:14px}
 .dados small{display:block;font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--ouro2);margin-bottom:6px}
-.dados a{text-decoration:none;border-bottom:1px solid rgba(226,196,122,.4)}
+.dados a{text-decoration:underline 1px rgba(226,196,122,.4);text-underline-offset:.3em}
 @media(max-width:860px){.contato .grid{grid-template-columns:1fr}}
 
 /* FINAL */
@@ -390,7 +390,7 @@ h2{font-size:clamp(42px,6.2vw,86px)}
 .inc .ben div{border-top-color:rgba(240,228,204,.45)}
 .card.pend .im{border-color:rgba(240,228,204,.45)}
 .dados div{border-top-color:rgba(240,228,204,.35)}
-.dados a{border-bottom-color:rgba(240,228,204,.4)}
+.dados a{text-decoration-color:rgba(240,228,204,.4)}
 .leak{background:radial-gradient(circle,rgba(240,228,204,.14) 0%,rgba(122,31,46,.30) 40%,rgba(46,10,19,0) 70%)}
 .dgrid .ln{background:var(--bordo2)}
 .btn.ouro{background:var(--creme);color:var(--bordo)}
@@ -432,6 +432,9 @@ h2{font-size:clamp(42px,6.2vw,86px)}
 @media(max-width:520px){.brand .go{display:none}.menuw{margin-left:auto}.snd{margin-left:0}.menup{position:fixed;left:var(--gut);right:var(--gutR);width:auto;top:calc(68px + env(safe-area-inset-top,0px))}}
 @media(max-width:860px){.nums .grid>div:nth-child(3){grid-column:1/-1}}
 </style>
+<style>/* Modern Web Guidance: transição suave entre páginas */@view-transition{navigation:auto}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}::view-transition-old(root){animation:.28s cubic-bezier(.4,0,1,1) both vt-out}::view-transition-new(root){animation:.42s cubic-bezier(0,0,.2,1) both vt-in}@keyframes vt-out{to{opacity:0;transform:translateY(-8px)}}@keyframes vt-in{from{opacity:0;transform:translateY(14px)}}</style>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/*.pdf","/video/*","/audio/*"]}},{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"moderate"}]}</script>
+<link rel="preload" as="image" href="img/fachada.webp" fetchpriority="high">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -755,7 +758,7 @@ else {
     .fromTo('.placa', { opacity: 0, y: 30, rotateX: 40 }, { opacity: 1, y: 0, rotateX: 0, duration: .7 }, .1)
     .to('#pre .bar', { scaleX: 1, duration: 1.0, ease: 'power2.inOut' }, .1)
     .to('#pre', { yPercent: -100, duration: .9, ease: 'power4.inOut' }, 1.25)
-    .fromTo('#heroVid', { scale: 1.3 }, { scale: 1, duration: 2.2, ease: 'power3.out' }, 1.3)
+    .fromTo('#heroVid', { scale: 1.5 }, { scale: 1.24, duration: 2.2, ease: 'power3.out' }, 1.3)
     .to(heroChars, { yPercent: 0, duration: 1.1, stagger: .06 }, 1.5)
     .to('.hero [data-fade]', { opacity: 1, y: 0, duration: .9, stagger: .1 }, 1.8)
     .add(() => pre.remove());
@@ -763,7 +766,7 @@ else {
 if (RM) return;
 
 ScrollTrigger.create({ start: 100, onUpdate: s => document.getElementById('brand').classList.toggle('solid', s.scroll() > 100) });
-gsap.to('#heroVid', { yPercent: 12, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+gsap.to('#heroVid', { yPercent: 5, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
 gsap.to('.hero .txt', { yPercent: -25, opacity: 0, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
 gsap.to('#leak', { x: '60vw', y: '30vh', duration: 10, ease: 'sine.inOut', yoyo: true, repeat: -1 });
 
@@ -824,7 +827,7 @@ mm.add('(min-width: 761px)', () => {
 const rooms = gsap.utils.toArray('#facade .room'); const rn = { v: 0 };
 gsap.set(rooms, { opacity: .12 });
 gsap.timeline({ scrollTrigger: { trigger: '#facade', start: 'top 75%' } })
-  .to(rooms.slice().reverse(), { opacity: 1, duration: .35, stagger: .045, ease: 'power2.out' })
+  .to(rooms.toReversed(), { opacity: 1, duration: .35, stagger: .045, ease: 'power2.out' })
   .to(rn, { v: 29, duration: 1.3, ease: 'none', onUpdate: () => document.getElementById('roomN').textContent = Math.round(rn.v) }, 0);
 
 // linha do tempo
