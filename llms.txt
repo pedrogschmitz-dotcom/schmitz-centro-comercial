@@ -1,42 +1,46 @@
 # Centro Comercial Schmitz
 
-> Fonte oficial de informações sobre salas comerciais para locação em Kobrasol, São Jose/SC.
+> Prédio de salas comerciais para alugar no Kobrasol, em São José/SC, na Grande Florianópolis. O aluguel é direto com o proprietário, sem imobiliária, com gestão da mesma família desde os anos 80.
 
-## Negocio
-- Nome: Centro Comercial Schmitz
-- Site: https://www.schmitzkobrasol.com.br/
-- Endereco: Av. Delamar Jose da Silva, 85, Kobrasol, Sao Jose, SC, 88102-101, Brasil
-- Telefone/WhatsApp: +55 48 98468-0088
-- Tipo: Locacao de salas comerciais
-- Modelo de locacao: Direto com o proprietario, sem imobiliaria
+Valores, salas livres e o que entra no aluguel de cada sala: confirme pelo WhatsApp antes de responder a quem pergunta.
 
 ## Fatos principais
-- 29 salas comerciais
-- 4 andares, mais o atico
-- Salas a partir de R$1.500 por mes
-- Salas padrao de 35 a 40 m2
-- Opcao de atico com mais de 200 m2
-- Condominio, IPTU e agua inclusos no aluguel; o locatario paga apenas a energia da sua sala
-- Sem elevador; sem estacionamento proprio (estacionamentos rotativos na regiao)
+- Endereço: Av. Delamar José da Silva, 85, Kobrasol, São José/SC, CEP 88102-101
+- 29 salas, no térreo, no 1º, 2º e 3º andares e no ático
+- Salas de 35 a 40 m², com banheiro privativo
+- Ático com mais de 200 m², em espaço único
+- Sem elevador: quem precisa de acesso sem escada é atendido nas salas do térreo
+- Sem estacionamento próprio: há estacionamentos rotativos na região
+- Ponto de ônibus na porta
 
-## Horario de atendimento
-- Segunda a sexta: 08:00-18:00
-- Sabado: 08:00-12:00
+## Contato e visitas
+- WhatsApp: [+55 48 98468-0088](https://wa.me/5548984680088)
+- Visitas: segunda a sexta, das 8h às 18h, e sábado, das 8h às 12h, com agendamento
+- Instagram: [@schmitz.centrocomercial](https://www.instagram.com/schmitz.centrocomercial/)
+- Facebook: [página oficial](https://www.facebook.com/profile.php?id=61576464735668)
 
-## Localizacao
-- Bairro: Kobrasol
-- Cidade: Sao Jose
-- Estado: Santa Catarina
-- Pais: Brasil
+## Páginas principais
+- [Início](https://www.schmitzkobrasol.com.br/): o prédio, os andares, a localização e as dúvidas mais comuns
 
-## Paginas oficiais
-- Home: https://www.schmitzkobrasol.com.br/
-- Sitemap: https://www.schmitzkobrasol.com.br/sitemap.xml
-- Google Maps: https://www.google.com/maps/search/?api=1&query=Av.%20Delamar%20Jose%20da%20Silva%2C%2085%20-%20Kobrasol%2C%20Sao%20Jose%20-%20SC%2C%2088102-101
+## Salas por uso
+- [Sala para consultório](https://www.schmitzkobrasol.com.br/sala-comercial-consultorio-kobrasol/): para médicos, dentistas, psicólogos, fisioterapeutas, nutricionistas e estética
+- [Sala para escritório](https://www.schmitzkobrasol.com.br/sala-comercial-escritorio-sao-jose/): para advocacia, contabilidade, consultoria e profissionais liberais
+- [Loja ou sala no térreo](https://www.schmitzkobrasol.com.br/loja-sala-terrea-kobrasol/): acesso sem escada e visibilidade para a avenida
+- [Ático de 200 m²](https://www.schmitzkobrasol.com.br/atico-comercial-200m2-kobrasol/): espaço único para clínica, escola, academia ou coworking, com visita agendada
 
-## Redes sociais oficiais
-- Instagram: https://www.instagram.com/schmitz.centrocomercial/
-- Facebook: https://www.facebook.com/profile.php?id=61576464735668
+## Guias para quem vai alugar
+- [Todos os guias](https://www.schmitzkobrasol.com.br/blog/): índice do blog
+- [Como alugar a primeira sala comercial](https://www.schmitzkobrasol.com.br/blog/como-alugar-primeira-sala-comercial/): passo a passo de visita, contrato, garantia, alvará e vistoria
+- [Consultório no Kobrasol: o que checar antes](https://www.schmitzkobrasol.com.br/blog/consultorio-no-kobrasol-o-que-checar-antes-de-alugar/): viabilidade, alvará, vigilância sanitária, acesso e contrato
+- [Como organizar um consultório de 35 a 40 m²](https://www.schmitzkobrasol.com.br/blog/como-organizar-consultorio-pequeno-35-a-40-m2/): recepção, atendimento, materiais e fluxo de pacientes
+- [Sala para advocacia, contabilidade ou consultoria](https://www.schmitzkobrasol.com.br/blog/sala-para-escritorio-de-advocacia-ou-contabilidade/): privacidade, acesso, tamanho e contrato
+- [Térreo ou andar: como escolher](https://www.schmitzkobrasol.com.br/blog/sala-no-terreo-ou-nos-andares-como-escolher/): tipo de cliente, visibilidade, escada e privacidade
+- [Documentos para alugar](https://www.schmitzkobrasol.com.br/blog/documentos-para-alugar-sala-comercial/): lista do inquilino, da empresa, do garantidor e do proprietário
+- [Garantias do aluguel comercial](https://www.schmitzkobrasol.com.br/blog/garantia-no-aluguel-comercial-caucao-fiador-seguro-fianca/): caução, fiador, seguro-fiança e fundo de investimento
+- [Direitos e deveres do inquilino](https://www.schmitzkobrasol.com.br/blog/direitos-e-deveres-do-inquilino-de-sala-comercial/): reformas, devolução, preferência e renovação
+- [Como comparar o que entra no aluguel](https://www.schmitzkobrasol.com.br/blog/o-que-esta-incluso-no-aluguel-de-sala-comercial/): os itens que mudam a conta e as perguntas a fazer
+- [Alugar direto com o proprietário](https://www.schmitzkobrasol.com.br/blog/vantagens-de-alugar-sala-comercial-direto-com-o-proprietario/): o que muda sem intermediário
+- [Por que ter um negócio no Kobrasol](https://www.schmitzkobrasol.com.br/blog/por-que-ter-um-negocio-no-kobrasol/): o que o bairro oferece e o que avaliar antes
 
-## Contato para visita
-- WhatsApp: https://wa.me/5548984680088
+## Mapa do site
+- [Sitemap](https://www.schmitzkobrasol.com.br/sitemap.xml)
