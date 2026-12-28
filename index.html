@@ -435,6 +435,7 @@ h2{font-size:clamp(42px,6.2vw,86px)}
 <style>/* Modern Web Guidance: transição suave entre páginas */@view-transition{navigation:auto}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}::view-transition-old(root){animation:.28s cubic-bezier(.4,0,1,1) both vt-out}::view-transition-new(root){animation:.42s cubic-bezier(0,0,.2,1) both vt-in}@keyframes vt-out{to{opacity:0;transform:translateY(-8px)}}@keyframes vt-in{from{opacity:0;transform:translateY(14px)}}</style>
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/*.pdf","/video/*","/audio/*"]}},{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"moderate"}]}</script>
 <link rel="preload" as="image" href="img/fachada.webp" fetchpriority="high">
+<script defer src="/js/medicao.js"></script>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
